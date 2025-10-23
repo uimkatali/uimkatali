@@ -2,4 +2,4 @@
 - 👀 I’m interested in any tech or dance subject
 - 🌱 I’m currently proficient in React, RTK, Typescript, MUI, Tailwind
 - 💞️ I’m looking to collaborate on development of any React based websites
-- 📫 How to reach me ---> you can e-mail me at miu.catalinm@gmail.com
+- 📫 How to reach me ---> miu.catalinm@gmail.com

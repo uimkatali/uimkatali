@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @uimkatali / Catalin Miu
 - 👀 I’m interested in any tech or dance subject
 - 🌱 -
-- 💞️ I’m looking to collaborate on development of any React based websites
+- 💞️ I’m looking to collaborate
 - 📫 How to reach me ---> miu.catalinm@gmail.com
